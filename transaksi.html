@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Transaksi | BookStore</title>
+
+<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>📚 BookStore</h2>
+</div>
+
+<ul>
+
+<li>
+<a href="dashboardadmin.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="kelolabuku.html">
+<i class="fa-solid fa-book"></i>
+Kelola Buku
+</a>
+</li>
+
+<li>
+<a href="kategori.html">
+<i class="fa-solid fa-layer-group"></i>
+Kategori
+</a>
+</li>
+
+<li>
+<a href="pengguna.html">
+<i class="fa-solid fa-users"></i>
+Pengguna
+</a>
+</li>
+
+<li>
+<a href="penjual.html">
+<i class="fa-solid fa-store"></i>
+Penjual
+</a>
+</li>
+
+<li>
+<a href="pembeli.html">
+<i class="fa-solid fa-cart-shopping"></i>
+Pembeli
+</a>
+</li>
+
+<li>
+<a href="pesanan.html">
+<i class="fa-solid fa-box"></i>
+Pesanan
+</a>
+</li>
+
+<li class="active">
+<a href="transaksi.html">
+<i class="fa-solid fa-credit-card"></i>
+Transaksi
+</a>
+</li>
+
+<li>
+<a href="laporan.html">
+<i class="fa-solid fa-chart-line"></i>
+Laporan
+</a>
+</li>
+
+<li>
+<a href="pengaturan.html">
+<i class="fa-solid fa-gear"></i>
+Pengaturan
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main">
+
+<div class="navbar">
+
+<div class="title">
+<h2>Transaksi</h2>
+</div>
+
+<div class="right-navbar">
+
+<input type="text" placeholder="Cari transaksi...">
+
+<i class="fa-solid fa-bell"></i>
+
+<div class="admin">
+<img src="https://i.pravatar.cc/45">
+<span>Andy</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="page-header">
+
+<h1>
+<i class="fa-solid fa-credit-card"></i>
+Data Transaksi
+</h1>
+
+<button class="btn">
+<i class="fa-solid fa-plus"></i>
+Tambah Transaksi
+</button>
+
+</div>
+
+<div class="table-box">
+
+<table>
+
+<tr>
+<th>No</th>
+<th>ID Transaksi</th>
+<th>Pembeli</th>
+<th>Metode</th>
+<th>Total</th>
+<th>Status</th>
+<th>Aksi</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>TRX001</td>
+<td>Christ</td>
+<td>QRIS</td>
+<td>Rp85.000</td>
+<td><span class="stok">Berhasil</span></td>
+<td>
+<button class="edit">Detail</button>
+<button class="delete">Hapus</button>
+</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>TRX002</td>
+<td>Rina</td>
+<td>Transfer Bank</td>
+<td>Rp70.000</td>
+<td><span class="stok">Berhasil</span></td>
+<td>
+<button class="edit">Detail</button>
+<button class="delete">Hapus</button>
+</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>TRX003</td>
+<td>Budi</td>
+<td>E-Wallet</td>
+<td>Rp95.000</td>
+<td><span class="stok">Pending</span></td>
+<td>
+<button class="edit">Detail</button>
+<button class="delete">Hapus</button>
+</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>TRX004</td>
+<td>Salsa</td>
+<td>Transfer Bank</td>
+<td>Rp120.000</td>
+<td><span class="stok">Berhasil</span></td>
+<td>
+<button class="edit">Detail</button>
+<button class="delete">Hapus</button>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<br>
+
+<div style="display:flex;justify-content:space-between;">
+
+<a href="pesanan.html" class="btn">
+<i class="fa-solid fa-arrow-left"></i>
+Sebelumnya
+</a>
+
+<a href="laporan.html" class="btn">
+Selanjutnya
+<i class="fa-solid fa-arrow-right"></i>
+</a>
+
+</div>
+
+</main>
+
+</body>
+</html>

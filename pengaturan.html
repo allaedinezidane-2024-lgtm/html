@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pengaturan | BookStore</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>📚 BookStore</h2>
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="dashboardadmin.html">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="kelolabuku.html">
+                    <i class="fa-solid fa-book"></i>
+                    Kelola Buku
+                </a>
+            </li>
+
+            <li>
+                <a href="kategori.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    Kategori
+                </a>
+            </li>
+
+            <li>
+                <a href="pengguna.html">
+                    <i class="fa-solid fa-users"></i>
+                    Pengguna
+                </a>
+            </li>
+
+            <li>
+                <a href="penjual.html">
+                    <i class="fa-solid fa-store"></i>
+                    Penjual
+                </a>
+            </li>
+
+            <li>
+                <a href="pembeli.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Pembeli
+                </a>
+            </li>
+
+            <li>
+                <a href="pesanan.html">
+                    <i class="fa-solid fa-box"></i>
+                    Pesanan
+                </a>
+            </li>
+
+            <li>
+                <a href="transaksi.html">
+                    <i class="fa-solid fa-credit-card"></i>
+                    Transaksi
+                </a>
+            </li>
+
+            <li>
+                <a href="laporan.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Laporan
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="pengaturan.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Pengaturan
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <!-- NAVBAR -->
+
+        <div class="navbar">
+
+            <div class="title">
+                <h2>Pengaturan</h2>
+            </div>
+
+            <div class="right-navbar">
+
+                <input type="text" placeholder="Cari pengaturan...">
+
+                <i class="fa-solid fa-bell"></i>
+
+                <div class="admin">
+
+                    <img src="https://i.pravatar.cc/45">
+
+                    <span>Andy</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- HEADER -->
+
+        <div class="page-header">
+
+            <h1>
+                <i class="fa-solid fa-gear"></i>
+                Pengaturan Sistem
+            </h1>
+
+            <button class="btn">
+                <i class="fa-solid fa-floppy-disk"></i>
+                Simpan
+            </button>
+
+        </div>
+
+        <!-- INFORMASI -->
+
+        <div class="table-box">
+
+            <h3 style="margin-bottom:20px;">Informasi BookStore</h3>
+
+            <table>
+
+                <tr>
+                    <th width="250">Pengaturan</th>
+                    <th>Nilai</th>
+                </tr>
+
+                <tr>
+                    <td>Nama Website</td>
+                    <td>BookStore</td>
+                </tr>
+
+                <tr>
+                    <td>Email Admin</td>
+                    <td>admin@bookstore.com</td>
+                </tr>
+
+                <tr>
+                    <td>Nomor Telepon</td>
+                    <td>0812-3456-7890</td>
+                </tr>
+
+                <tr>
+                    <td>Alamat</td>
+                    <td>Surabaya, Jawa Timur</td>
+                </tr>
+
+                <tr>
+                    <td>Versi Sistem</td>
+                    <td>1.0.0</td>
+                </tr>
+
+                <tr>
+                    <td>Status Website</td>
+                    <td>Aktif</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <br>
+
+        <!-- PENGATURAN -->
+
+        <div class="table-box">
+
+            <h3 style="margin-bottom:20px;">Pengaturan Cepat</h3>
+
+            <table>
+
+                <tr>
+                    <th>Fitur</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Mode Maintenance</td>
+                    <td>Nonaktif</td>
+                </tr>
+
+                <tr>
+                    <td>Notifikasi Email</td>
+                    <td>Aktif</td>
+                </tr>
+
+                <tr>
+                    <td>Backup Database</td>
+                    <td>Aktif</td>
+                </tr>
+
+                <tr>
+                    <td>Auto Update</td>
+                    <td>Aktif</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <br>
+
+        <!-- NAVIGASI -->
+
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+
+            <a href="laporan.html" class="btn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Sebelumnya
+
+            </a>
+
+            <a href="login.html"
+                class="btn logout-btn"
+                onclick="return confirm('Apakah Anda yakin ingin keluar dari BookStore?')">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Keluar
+
+            </a>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

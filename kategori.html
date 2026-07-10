@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kategori | BookStore</title>
+
+<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+        <h2>📚 BookStore</h2>
+    </div>
+
+    <ul>
+
+        <li>
+            <a href="dashboardadmin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="kelolabuku.html">
+                <i class="fa-solid fa-book"></i>
+                Kelola Buku
+            </a>
+        </li>
+
+        <li class="active">
+            <a href="kategori.html">
+                <i class="fa-solid fa-layer-group"></i>
+                Kategori
+            </a>
+        </li>
+
+        <li>
+            <a href="pengguna.html">
+                <i class="fa-solid fa-users"></i>
+                Pengguna
+            </a>
+        </li>
+
+        <li>
+            <a href="penjual.html">
+                <i class="fa-solid fa-store"></i>
+                Penjual
+            </a>
+        </li>
+
+        <li>
+            <a href="pembeli.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Pembeli
+            </a>
+        </li>
+
+        <li>
+            <a href="pesanan.html">
+                <i class="fa-solid fa-box"></i>
+                Pesanan
+            </a>
+        </li>
+
+        <li>
+            <a href="transaksi.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Transaksi
+            </a>
+        </li>
+
+        <li>
+            <a href="laporan.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Laporan
+            </a>
+        </li>
+
+        <li>
+            <a href="pengaturan.html">
+                <i class="fa-solid fa-gear"></i>
+                Pengaturan
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main">
+
+<div class="navbar">
+
+    <div class="title">
+        <h2>Kategori Buku</h2>
+    </div>
+
+    <div class="right-navbar">
+
+        <input type="text" placeholder="Cari kategori...">
+
+        <i class="fa-solid fa-bell"></i>
+
+        <div class="admin">
+
+            <img src="https://i.pravatar.cc/45">
+
+            <span>Andy</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="page-header">
+
+    <h1>
+        <i class="fa-solid fa-layer-group"></i>
+        Data Kategori
+    </h1>
+
+    <div class="page-action">
+
+        <a href="kelolabuku.html" class="btn back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Kelola Buku
+        </a>
+
+        <button class="btn">
+            <i class="fa-solid fa-plus"></i>
+            Tambah Kategori
+        </button>
+
+        <a href="pengguna.html" class="btn next-btn">
+            Pengguna
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</div>
+
+<div class="table-box">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+<th>Nama Kategori</th>
+<th>Jumlah Buku</th>
+<th>Status</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>1</td>
+<td>Novel</td>
+<td>215 Buku</td>
+<td><span class="stok">Aktif</span></td>
+
+<td>
+
+<button class="edit">
+<i class="fa-solid fa-pen"></i>
+Edit
+</button>
+
+<button class="delete">
+<i class="fa-solid fa-trash"></i>
+Hapus
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+<td>Komik</td>
+<td>180 Buku</td>
+<td><span class="stok">Aktif</span></td>
+
+<td>
+
+<button class="edit">
+<i class="fa-solid fa-pen"></i>
+Edit
+</button>
+
+<button class="delete">
+<i class="fa-solid fa-trash"></i>
+Hapus
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+<td>Pengembangan Diri</td>
+<td>95 Buku</td>
+<td><span class="stok">Aktif</span></td>
+
+<td>
+
+<button class="edit">
+<i class="fa-solid fa-pen"></i>
+Edit
+</button>
+
+<button class="delete">
+<i class="fa-solid fa-trash"></i>
+Hapus
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+<td>Pendidikan</td>
+<td>145 Buku</td>
+<td><span class="stok">Aktif</span></td>
+
+<td>
+
+<button class="edit">
+<i class="fa-solid fa-pen"></i>
+Edit
+</button>
+
+<button class="delete">
+<i class="fa-solid fa-trash"></i>
+Hapus
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>5</td>
+<td>Teknologi</td>
+<td>68 Buku</td>
+<td><span class="stok">Aktif</span></td>
+
+<td>
+
+<button class="edit">
+<i class="fa-solid fa-pen"></i>
+Edit
+</button>
+
+<button class="delete">
+<i class="fa-solid fa-trash"></i>
+Hapus
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+</body>
+</html>

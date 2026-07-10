@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+
+
+<head>
+
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>Dashboard Penjual | BookStore</title>
+
+
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet" href="penjual.css">
+
+
+
+<link rel="stylesheet"
+
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ================= SIDEBAR ================= -->
+
+
+
+<aside class="sidebar">
+
+
+
+<div class="logo">
+
+<h2>📚 BookStore</h2>
+
+</div>
+
+
+
+<ul>
+
+
+
+<li class="active">
+
+<a href="dashboardpenjual.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="produksaya.html"> 
+
+<i class="fa-solid fa-book"></i>
+
+Produk Saya
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="pesananjual.html"> 
+
+<i class="fa-solid fa-box"></i>
+
+Pesanan Masuk
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="transaksipenjual.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Transaksi
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="laporanpenjual.html"> 
+
+<i class="fa-solid fa-chart-line"></i>
+
+Laporan
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="profilpenjual.html"> 
+
+<i class="fa-solid fa-user"></i>
+
+Profil
+
+</a>
+
+</li>
+
+
+
+<li>
+
+<a href="login.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+</aside>
+
+
+
+<!-- ================= MAIN ================= -->
+
+
+
+<main class="main">
+
+
+
+<div class="navbar">
+
+
+
+<div class="title">
+
+<h2>Dashboard Penjual</h2>
+
+</div>
+
+
+
+<div class="right-navbar">
+
+
+
+<input type="text" placeholder="Cari Produk...">
+
+
+
+<i class="fa-solid fa-bell"></i>
+
+
+
+<div class="admin">
+
+
+
+<img src="https://i.pravatar.cc/45?img=12">
+
+
+
+<span>Bonnie</span>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<!-- WELCOME -->
+
+
+
+<section class="welcome">
+
+
+
+<h1>Selamat Datang, Bonnie 👋</h1>
+
+
+
+<p>
+
+Kelola produk, pantau penjualan, dan tingkatkan performa tokomu.
+
+</p>
+
+
+
+</section>
+
+
+
+<!-- CARD -->
+
+
+
+<section class="cards">
+
+
+
+<div class="card">
+
+
+
+<i class="fa-solid fa-book"></i>
+
+
+
+<h3>Total Produk</h3>
+
+
+
+<h2>35</h2>
+
+
+
+</div>
+
+
+
+<div class="card">
+
+
+
+<i class="fa-solid fa-box"></i>
+
+
+
+<h3>Pesanan Masuk</h3>
+
+
+
+<h2>18</h2>
+
+
+
+</div>
+
+
+
+<div class="card">
+
+
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+
+
+<h3>Produk Terjual</h3>
+
+
+
+<h2>560</h2>
+
+
+
+</div>
+
+
+
+<div class="card">
+
+
+
+<i class="fa-solid fa-wallet"></i>
+
+
+
+<h3>Pendapatan</h3>
+
+
+
+<h2>Rp12.500.000</h2>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<!-- CONTENT -->
+
+
+
+<section class="content">
+
+
+
+<!-- GRAFIK -->
+
+
+
+<div class="chart">
+
+
+
+<div class="title-box">
+
+
+
+<h2>Grafik Penjualan</h2>
+
+
+
+<span>2026</span>
+
+
+
+</div>
+
+
+
+<div class="bars">
+
+
+
+<div class="bar">
+
+<div class="fill jan"></div>
+
+<p>Jan</p>
+
+</div>
+
+
+
+<div class="bar">
+
+<div class="fill feb"></div>
+
+<p>Feb</p>
+
+</div>
+
+
+
+<div class="bar">
+
+<div class="fill mar"></div>
+
+<p>Mar</p>
+
+</div>
+
+
+
+<div class="bar">
+
+<div class="fill apr"></div>
+
+<p>Apr</p>
+
+</div>
+
+
+
+<div class="bar">
+
+<div class="fill mei"></div>
+
+<p>Mei</p>
+
+</div>
+
+
+
+<div class="bar">
+
+<div class="fill jun"></div>
+
+<p>Jun</p>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<!-- AKTIVITAS -->
+
+
+
+<div class="activity">
+
+
+
+    <div class="title-box">
+
+
+
+        <h2>Aktivitas Terbaru</h2>
+
+
+
+    </div>
+
+
+
+    <ul>
+
+
+
+        <li>📚 Produk <span>Atomic Habits</span> berhasil ditambahkan.</li>
+
+
+
+        <li>🛒 Christ membeli <span>Laskar Pelangi</span>.</li>
+
+
+
+        <li>💳 Pembayaran <span>Rp170.000</span> berhasil diterima.</li>
+
+
+
+        <li>📦 Pesanan BK-102 sedang dikirim.</li>
+
+
+
+        <li>⭐ Produk mendapat ulasan bintang 5.</li>
+
+
+
+    </ul>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<!-- QUICK ACTION -->
+
+
+
+<section class="quick-action">
+
+
+
+    <div class="action-card">
+
+
+
+        <a href="produksaya.html">
+
+
+
+            <i class="fa-solid fa-plus"></i>
+
+
+
+            <h3>Tambah Produk</h3>
+
+
+
+        </a>
+
+
+
+    </div>
+
+
+
+    <div class="action-card">
+
+
+
+        <a href="pesananjual.html">
+
+
+
+            <i class="fa-solid fa-box"></i>
+
+
+
+            <h3>Pesanan</h3>
+
+
+
+        </a>
+
+
+
+    </div>
+
+
+
+    <div class="action-card">
+
+
+
+        <a href="laporanpenjual.html">
+
+
+
+            <i class="fa-solid fa-chart-line"></i>
+
+
+
+            <h3>Laporan</h3>
+
+
+
+        </a>
+
+
+
+    </div>
+
+
+
+    <div class="action-card">
+
+
+
+        <a href="profilpenjual.html">
+
+
+
+            <i class="fa-solid fa-user"></i>
+
+
+
+            <h3>Profil</h3>
+
+
+
+        </a>
+
+
+
+    </div>
+
+
+
+</section>
+
+
+
+<!-- PRODUK TERLARIS -->
+
+
+
+<section class="content">
+
+
+
+<div class="chart">
+
+
+
+<div class="title-box">
+
+
+
+<h2>Produk Terlaris</h2>
+
+
+
+</div>
+
+
+
+<table>
+
+
+
+<tr>
+
+
+
+<th>Judul</th>
+
+
+
+<th>Terjual</th>
+
+
+
+</tr>
+
+
+
+<tr>
+
+<td>Atomic Habits</td>
+
+
+
+<td>210 Buku</td>
+
+
+
+</tr>
+
+
+
+<tr>
+
+
+
+<td>Laskar Pelangi</td>
+
+
+
+<td>180 Buku</td>
+
+
+
+</tr>
+
+
+
+<tr>
+
+
+
+<td>Filosofi Teras</td>
+
+
+
+<td>135 Buku</td>
+
+
+
+</tr>
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+<div class="activity">
+
+<div class="title-box">
+
+
+
+<h2>Ringkasan</h2>
+
+</div>
+
+<ul>
+
+<li>💰 Pendapatan Bulan Ini <span>Rp12.500.000</span></li>
+
+<li>📚 Total Produk <span>35</span></li>
+
+<li>📦 Pesanan Diproses <span>18</span></li>
+
+<li>⭐ Rating Toko <span>4.9 / 5</span></li>
+
+<li>🔥 Produk Terlaris <span>Atomic Habits</span></li>
+
+
+</ul>
+
+</div>
+
+</section>
+
+</main>
+
+</body>
+
+
+</html>

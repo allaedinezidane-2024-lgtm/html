@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Admin | BookStore</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+
+    <div class="logo">
+        <h2>📚 BookStore</h2>
+    </div>
+
+
+
+    <ul>
+
+
+        <li class="active">
+            <a href="dashboard-admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="kelolabuku.html">
+                <i class="fa-solid fa-book"></i>
+                Kelola Buku
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="kategori.html">
+                <i class="fa-solid fa-layer-group"></i>
+                Kategori
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="pengguna.html">
+                <i class="fa-solid fa-users"></i>
+                Pengguna
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="penjual.html">
+                <i class="fa-solid fa-store"></i>
+                Penjual
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="pembeli.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Pembeli
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="pesanan.html">
+                <i class="fa-solid fa-box"></i>
+                Pesanan
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="transaksi.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Transaksi
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="laporan.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Laporan
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="pengaturan.html">
+                <i class="fa-solid fa-gear"></i>
+                Pengaturan
+            </a>
+        </li>
+
+
+
+        <li>
+            <a href="#">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+
+
+    </ul>
+
+
+</aside>
+
+
+
+
+
+<!-- ================= MAIN ================= -->
+
+
+<main class="main">
+
+
+
+<!-- NAVBAR -->
+
+
+<div class="navbar">
+
+
+    <div class="title">
+
+        <h2>Dashboard Admin</h2>
+
+    </div>
+
+
+
+    <div class="right-navbar">
+
+
+        <input type="text" placeholder="Cari...">
+
+
+
+        <i class="fa-solid fa-bell"></i>
+
+
+
+        <div class="admin">
+
+
+            <img src="https://i.pravatar.cc/45">
+
+
+            <span>Andy</span>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+<!-- WELCOME -->
+
+
+<section class="welcome">
+
+
+    <h1>
+        Selamat Datang, Andy 👋
+    </h1>
+
+
+    <p>
+        Kelola seluruh aktivitas BookStore melalui dashboard admin.
+    </p>
+
+
+</section>
+
+
+
+
+
+<!-- CARD STATISTIK -->
+
+
+<section class="cards">
+
+
+<div class="card">
+
+    <i class="fa-solid fa-book"></i>
+
+    <h3>Total Buku</h3>
+
+    <h2>1.250</h2>
+
+</div>
+
+<div class="card">
+
+    <i class="fa-solid fa-store"></i>
+
+    <h3>Penjual</h3>
+
+    <h2>85</h2>
+
+</div>
+
+
+<div class="card">
+
+    <i class="fa-solid fa-users"></i>
+
+    <h3>Pembeli</h3>
+
+    <h2>3.420</h2>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+    <i class="fa-solid fa-wallet"></i>
+
+    <h3>Pendapatan</h3>
+
+    <h2>Rp245 Jt</h2>
+
+</div>
+
+
+
+</section>
+
+<!-- ================= CONTENT ================= -->
+
+
+<section class="content">
+
+
+
+<!-- GRAFIK -->
+
+
+<div class="chart">
+
+
+    <div class="title-box">
+
+        <h2>Grafik Penjualan Bulanan</h2>
+
+        <span>2026</span>
+
+    </div>
+
+
+    <div class="bars">
+
+
+        <div class="bar">
+
+            <div class="fill jan"></div>
+
+            <p>Jan</p>
+
+        </div>
+
+
+
+        <div class="bar">
+
+            <div class="fill feb"></div>
+
+            <p>Feb</p>
+
+        </div>
+
+
+
+        <div class="bar">
+
+            <div class="fill mar"></div>
+
+            <p>Mar</p>
+
+        </div>
+
+
+
+        <div class="bar">
+
+            <div class="fill apr"></div>
+
+            <p>Apr</p>
+
+        </div>
+
+
+
+        <div class="bar">
+
+            <div class="fill mei"></div>
+
+            <p>Mei</p>
+
+        </div>
+
+
+
+        <div class="bar">
+
+            <div class="fill jun"></div>
+
+            <p>Jun</p>
+
+        </div>
+
+
+
+    </div>
+
+
+
+</div>
+
+
+<!-- AKTIVITAS -->
+
+<div class="activity">
+
+    <div class="title-box">
+
+        <h2>Aktivitas Terbaru</h2>
+
+    </div>
+
+    <ul>
+
+        <li>
+            📚 Bonnie menambahkan buku 
+            <span>Atomic Habits</span>
+        </li>
+
+
+        <li>
+            🛒 Christ membeli 
+            <span>Laskar Pelangi</span>
+        </li>
+
+
+
+        <li>
+            👤 Andy menambahkan kategori baru
+        </li>
+
+
+
+        <li>
+            💳 Pembayaran berhasil 
+            <span>Rp275.000</span>
+        </li>
+
+
+
+        <li>
+            📦 Pesanan #BK102 selesai dikirim
+        </li>
+
+
+
+    </ul>
+
+
+
+</div>
+
+</section>
+
+
+<!-- ================= QUICK ACTION ================= -->
+
+
+<section class="quick-action">
+
+
+
+<div class="action-card">
+
+
+    <a href="kelolabuku.html">
+
+
+        <i class="fa-solid fa-plus"></i>
+
+
+        <h3>
+            Tambah Buku
+        </h3>
+
+
+    </a>
+
+</div>
+
+<div class="action-card">
+
+
+    <a href="penjual.html">
+
+        <i class="fa-solid fa-user-plus"></i>
+
+        <h3>
+            Tambah Penjual
+        </h3>
+
+    </a>
+
+</div>
+
+<div class="action-card">
+
+    <a href="kategori.html">
+
+        <i class="fa-solid fa-tags"></i>
+
+        <h3>
+            Kategori
+        </h3>
+
+    </a>
+
+</div>
+
+<div class="action-card">
+
+
+    <a href="laporan.html">
+
+        <i class="fa-solid fa-file-lines"></i>
+
+        <h3>
+            Laporan
+        </h3>
+
+    </a>
+
+</div>
+
+</section>
+
+</main>
+
+
+</body>
+
+
+</html>

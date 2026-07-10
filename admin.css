@@ -1,0 +1,335 @@
+/* =========================
+   ADMIN CSS - KELOLA BUKU
+========================= */
+
+
+/* HEADER HALAMAN */
+
+.page-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin:30px 40px;
+
+}
+
+
+.page-header h1{
+
+    color:#222;
+
+    font-size:28px;
+
+}
+
+
+
+
+/* BUTTON TAMBAH */
+
+.btn{
+
+    background:#1565F5;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+.btn:hover{
+
+    background:#0d47b8;
+
+}
+
+
+
+
+
+/* TABLE BOX */
+
+.table-box{
+
+    background:white;
+
+    margin:0 40px;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+
+
+/* TABLE */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+table th{
+
+    background:#1565F5;
+
+    color:white;
+
+    padding:15px;
+
+    text-align:left;
+
+}
+
+
+
+table td{
+
+    padding:15px;
+
+    border-bottom:1px solid #eee;
+
+    color:#444;
+
+}
+
+
+
+table tr:hover{
+
+    background:#f8faff;
+
+}
+
+
+
+
+
+/* COVER BUKU */
+
+.cover{
+
+    width:50px;
+
+    height:70px;
+
+    background:#eee;
+
+    border-radius:5px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+/* STOK */
+
+.stok{
+
+    background:#d4edda;
+
+    color:#198754;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* BUTTON AKSI */
+
+.edit{
+
+    background:#ffc107;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+
+
+.delete{
+
+    background:#dc3545;
+
+    color:white;
+
+    padding:8px 12px;
+
+    border-radius:8px;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+
+
+.edit:hover{
+
+    background:#d39e00;
+
+}
+
+
+
+.delete:hover{
+
+    background:#b02a37;
+
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+
+    table{
+
+        font-size:14px;
+
+    }
+
+
+    .page-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+}
+
+/* ===========================
+   PAGE NAVIGATION
+=========================== */
+
+.page-action{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.page-action a{
+
+    text-decoration:none;
+
+}
+
+.back-btn{
+
+    background:#6c757d;
+
+    color:#fff;
+
+}
+
+.back-btn:hover{
+
+    background:#5a6268;
+
+}
+
+.next-btn{
+
+    background:#198754;
+
+    color:#fff;
+
+}
+
+.next-btn:hover{
+
+    background:#157347;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.page-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+.page-action{
+
+    width:100%;
+
+    flex-wrap:wrap;
+
+}
+
+.page-action .btn{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+}
